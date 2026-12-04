@@ -1,18 +1,20 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/coulomb-pseudopotential-einstein-optimality-ceiling; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24416391>
 
 # The Coulomb pseudopotential and the optimality of the Einstein spectrum for the linear Eliashberg ceiling
-Research record: [The Coulomb pseudopotential and the optimality of the Einstein spectrum for the linear Eliashberg ceiling](https://supermatics.io/research/coulomb-pseudopotential-einstein-optimality).
+Research record: [The Coulomb pseudopotential and the optimality of the Einstein spectrum for the linear Eliashberg ceiling](https://doi.org/10.5281/zenodo.24416391).
 
 Davis Rens  
-SuperMatics Inc.  
+SuperMatics (acquired 2026)  
 [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)  
 Version 2.0.0
 
 Paper DOI: <https://doi.org/10.5281/zenodo.24416391>  
 Replay supplement DOI: <https://doi.org/10.5281/zenodo.24416392>  
-Source: <https://github.com/SuperMatics-Inc/coulomb-pseudopotential-einstein-optimality-ceiling>
+Source: <https://github.com/davrens101/coulomb-pseudopotential-einstein-optimality-ceiling>
 
 Version 1 of the same records: paper <https://doi.org/10.5281/zenodo.24409773>, replay
 supplement <https://doi.org/10.5281/zenodo.24409779>.
@@ -134,7 +136,7 @@ never observed.
 File integrity can be checked before replaying:
 
 ```
-sha256sum -c MANIFEST.sha256
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 (cd records/einstein-opt2 && sha256sum -c SHA256SUMS)
 ```
 
