@@ -1,6 +1,6 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-README.md was edited after release and is excluded from this check.
+README.md and CITATION.cff were edited after release and are excluded from this check.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24416391>
 
@@ -137,7 +137,6 @@ File integrity can be checked before replaying:
 
 ```
 grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
- MANIFEST.sha256 | sha256sum -c -
 (cd records/einstein-opt2 && sha256sum -c SHA256SUMS)
 ```
 
