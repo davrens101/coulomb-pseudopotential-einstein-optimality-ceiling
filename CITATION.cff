@@ -7,11 +7,11 @@ license: Apache-2.0
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24416392
-url: https://supermatics.io/research/coulomb-pseudopotential-einstein-optimality
-repository-code: 'https://github.com/SuperMatics-Inc/coulomb-pseudopotential-einstein-optimality-ceiling'
+url: https://doi.org/10.5281/zenodo.24416391
+repository-code: 'https://github.com/davrens101/coulomb-pseudopotential-einstein-optimality-ceiling'
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24416391
@@ -25,7 +25,7 @@ preferred-citation:
   authors:
     - family-names: Rens
       given-names: Davis
-      affiliation: SuperMatics Inc.
+      affiliation: SuperMatics (acquired 2026)
       orcid: 'https://orcid.org/0000-0001-5839-5197'
   doi: 10.5281/zenodo.24416391
   year: 2026
