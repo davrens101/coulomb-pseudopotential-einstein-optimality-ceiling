@@ -136,7 +136,8 @@ never observed.
 File integrity can be checked before replaying:
 
 ```
-grep -vE ' [*]?(\./)?README\.md MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
+ MANIFEST.sha256 | sha256sum -c -
 (cd records/einstein-opt2 && sha256sum -c SHA256SUMS)
 ```
 
