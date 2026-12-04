@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24416391>
-
 # The Coulomb pseudopotential and the optimality of the Einstein spectrum for the linear Eliashberg ceiling
+
+Explore when the Einstein spectrum optimizes a linear pairing ceiling after adding a Coulomb penalty.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `(cd records/common-cutoff && python -B replay.py)`.
+
 Research record: [The Coulomb pseudopotential and the optimality of the Einstein spectrum for the linear Eliashberg ceiling](https://doi.org/10.5281/zenodo.24416391).
 
 Davis Rens  
@@ -167,3 +168,7 @@ grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MAN
 The paper (`paper/`, `CLAIMS.md`, `BUILD.md`) is released under CC BY 4.0; the replay
 supplement (the scripts under `records/` and `C-LAMBDA/`) is released under the Apache
 License 2.0. See `LICENSE`.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
